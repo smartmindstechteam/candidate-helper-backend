@@ -28,6 +28,10 @@ use App\Http\Controllers\ExpenseController;
 use App\Http\Controllers\BudgetAllocationController;
 use App\Http\Controllers\ExpenseCategoryController;
 use App\Http\Controllers\ApprovalWorkflowController;
+use App\Http\Controllers\MessageController;
+use App\Http\Controllers\MessageRecipientController;
+use App\Http\Controllers\MessageTemplateController;
+
 
 /*
 |--------------------------------------------------------------------------
@@ -76,3 +80,6 @@ Route::apiResource('approval-workflows', ApprovalWorkflowController::class);
 // Extra custom endpoints
 Route::put('/expenses/{id}/approve', [ExpenseController::class, 'approve']);
 Route::get('/financial-summary', [FundController::class, 'summary']);
+Route::apiResource('messages', MessageController::class);
+Route::apiResource('message-recipients', MessageRecipientController::class)->only(['index','update']);
+Route::apiResource('message-templates', MessageTemplateController::class);
