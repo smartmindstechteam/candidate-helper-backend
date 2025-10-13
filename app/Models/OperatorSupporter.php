@@ -5,15 +5,10 @@ namespace App\Models;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Relations\Pivot;
 
-class OperatorTask extends Pivot
+class OperatorSupporter extends Pivot
 {
     use HasFactory;
 
-    protected $table = 'operator_tasks';
-
-    protected $fillable = [
-        'operator_id',
-        'task_id',
-        'status',
-    ];
+    protected $table = 'operator_supporters';
+    protected $fillable = ['operator_id', 'supporter_id'];
 }

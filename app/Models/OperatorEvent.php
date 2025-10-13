@@ -10,10 +10,5 @@ class OperatorEvent extends Pivot
     use HasFactory;
 
     protected $table = 'operator_events';
-
-    protected $fillable = [
-        'operator_id',
-        'event_id',
-        'role', // organizer, coordinator, attendee
-    ];
+    protected $fillable = ['operator_id', 'event_id', 'role'];
 }

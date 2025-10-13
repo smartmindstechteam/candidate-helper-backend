@@ -9,12 +9,7 @@ class OperatorActivityLog extends Model
 {
     use HasFactory;
 
-    protected $fillable = [
-        'operator_id',
-        'action',
-        'entity_type',
-        'entity_id',
-    ];
+    protected $fillable = ['operator_id', 'entity_type', 'entity_id', 'action', 'description'];
 
     public function operator()
     {

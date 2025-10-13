@@ -10,24 +10,15 @@ class Region extends Model
     use HasFactory;
 
     protected $fillable = [
-        'name',
-        'latitude',
-        'longitude',
-        'boundary',
+        'name', 'latitude', 'longitude', 'boundary'
     ];
 
     protected $casts = [
-        'boundary' => 'array',
+        'boundary' => 'array', // GeoJSON boundary as array
     ];
 
-    // Relationships
     public function districts()
     {
         return $this->hasMany(District::class);
-    }
-
-    public function supporters()
-    {
-        return $this->hasMany(Supporter::class);
     }
 }

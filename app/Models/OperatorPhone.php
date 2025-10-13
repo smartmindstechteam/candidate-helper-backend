@@ -9,10 +9,7 @@ class OperatorPhone extends Model
 {
     use HasFactory;
 
-    protected $fillable = [
-        'operator_id',
-        'phone',
-    ];
+    protected $fillable = ['operator_id', 'phone'];
 
     public function operator()
     {

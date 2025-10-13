@@ -9,13 +9,8 @@ class SupporterPhone extends Model
 {
     use HasFactory;
 
-    protected $fillable = [
-        'supporter_id',
-        'phone_number',
-        'is_primary',
-    ];
+    protected $fillable = ['supporter_id', 'phone'];
 
-    // Relationships
     public function supporter()
     {
         return $this->belongsTo(Supporter::class);

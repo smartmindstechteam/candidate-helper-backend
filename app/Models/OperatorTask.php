@@ -10,10 +10,5 @@ class OperatorTask extends Pivot
     use HasFactory;
 
     protected $table = 'operator_tasks';
-
-    protected $fillable = [
-        'operator_id',
-        'task_id',
-        'status',
-    ];
+    protected $fillable = ['operator_id', 'task_id', 'status'];
 }

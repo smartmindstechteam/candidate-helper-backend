@@ -10,20 +10,11 @@ class PollingStation extends Model
     use HasFactory;
 
     protected $fillable = [
-        'district_id',
-        'name',
-        'latitude',
-        'longitude',
+        'district_id', 'name', 'latitude', 'longitude'
     ];
 
-    // Relationships
     public function district()
     {
         return $this->belongsTo(District::class);
-    }
-
-    public function supporters()
-    {
-        return $this->hasMany(Supporter::class, 'pollingstation_id');
     }
 }

@@ -5,16 +5,11 @@ namespace App\Models;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
-class OperatorActivityLog extends Model
+class OperatorFund extends Model
 {
     use HasFactory;
 
-    protected $fillable = [
-        'operator_id',
-        'action',
-        'entity_type',
-        'entity_id',
-    ];
+    protected $fillable = ['operator_id', 'amount', 'category', 'source', 'description'];
 
     public function operator()
     {
